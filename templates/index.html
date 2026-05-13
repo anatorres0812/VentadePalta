@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Splash</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="splash">
+    <img src="{{ url_for('static', filename='images/logo.png') }}" class="logo">
+</div>
+
+<script>
+    setTimeout(()=>{
+        window.location.href="/welcome"
+    },2000)
+</script>
+
+</body>
+</html>
